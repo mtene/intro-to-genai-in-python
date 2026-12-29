@@ -1,6 +1,6 @@
-# Introduction to Gen-AI in Python
+# Introduction to Agentic AI in Python
 
-This is a tutorial for those looking to get started programming GenAI-based applications in Python.
+This is a tutorial for those looking to get started programming agentic applications in Python.
 
 Lesson | Links
 ---    |---
@@ -18,7 +18,7 @@ DeepAgents CLI | 📖 [Exercise](/src/chatbot/lessons/exercises/e10_deep_agent/R
 Agent-to-Agent Protocol (A2A) | 📖 [Exercise](/src/chatbot/lessons/exercises/e11_a2a/README.md) ✅ [Solution](/src/chatbot/lessons/solutions/s11_a2a/README.md)
 Observability | 📖 [Exercise](/src/chatbot/lessons/exercises/e12_observability/README.md)
 
-A basic [`streamlit`](https://docs.streamlit.io/get-started) chat UI is provided, so that the lessons can solely focus on the chatbot logic.
+A basic UI is provided, so that the lessons can solely focus on the agent logic.
 
 ![Chat UI](/images/ui.png)
 
